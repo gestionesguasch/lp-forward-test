@@ -1,58 +1,58 @@
 # Prueba en vivo de LP concentrado
 
-**Actualizado:** 28/11/2026 21:44 UTC · **8.4 días de datos** · 28 lecturas · huecos: 104
+**Actualizado:** 29/11/2026 02:41 UTC · **8.6 días de datos** · 29 lecturas · huecos: 108
 
 Cada ~5 min GitHub lee de la blockchain las comisiones reales de 4 pools de Uniswap v3 y simula posiciones virtuales de 1000 $ (no se mueve dinero). **SIN cobertura** = solo el LP. **CON cobertura** = LP + corto en Hyperliquid del mismo tamaño (quita la direccion del precio, incluye funding real; haría falta ~30 % extra de margen).
 
 Lo que buscamos: **CON cobertura positivo y estable durante 2-3 semanas.** El anualizado solo aparece a partir de 1 día y con pocos dias exagera: fíjate tambien en el %.
 
 ## BASE ETH 0.30
-Precio 1,641.59 (-5.2% desde el inicio) · mitad/mitad sin LP: -2.59%
+Precio 1,641.98 (-5.2% desde el inicio) · mitad/mitad sin LP: -2.58%
 
 | Rango | Reajuste | En rango | Reajustes | Comisiones | SIN cobertura | CON cobertura |
 |---|---|---|---|---|---|---|
-| ±5% | al salir | 96% | 2 | 47.42 $ | -2.52% (-67%/año) | -1.57% (-50%/año) |
-| ±5% | tras 24 h | 79% | 0 | 34.08 $ | -0.72% (-27%/año) | -2.13% (-61%/año) |
-| ±10% | al salir | 100% | 0 | 27.53 $ | -0.72% (-27%/año) | -0.89% (-32%/año) |
-| ±10% | tras 24 h | 100% | 0 | 27.53 $ | -0.72% (-27%/año) | -0.89% (-32%/año) |
-| ±20% | al salir | 100% | 0 | 15.21 $ | -1.63% (-51%/año) | -0.54% (-21%/año) |
-| ±20% | tras 24 h | 100% | 0 | 15.21 $ | -1.63% (-51%/año) | -0.54% (-21%/año) |
+| ±5% | al salir | 96% | 2 | 47.50 $ | -2.50% (-66%/año) | -1.56% (-49%/año) |
+| ±5% | tras 24 h | 77% | 0 | 34.08 $ | -0.70% (-26%/año) | -2.12% (-60%/año) |
+| ±10% | al salir | 100% | 0 | 27.58 $ | -0.70% (-26%/año) | -0.88% (-31%/año) |
+| ±10% | tras 24 h | 100% | 0 | 27.58 $ | -0.70% (-26%/año) | -0.88% (-31%/año) |
+| ±20% | al salir | 100% | 0 | 15.23 $ | -1.61% (-50%/año) | -0.54% (-20%/año) |
+| ±20% | tras 24 h | 100% | 0 | 15.23 $ | -1.61% (-50%/año) | -0.54% (-20%/año) |
 
 ## BASE ETH 0.05
-Precio 1,637.63 (-5.4% desde el inicio) · mitad/mitad sin LP: -2.69%
+Precio 1,640.79 (-5.2% desde el inicio) · mitad/mitad sin LP: -2.60%
 
 | Rango | Reajuste | En rango | Reajustes | Comisiones | SIN cobertura | CON cobertura |
 |---|---|---|---|---|---|---|
-| ±5% | al salir | 96% | 2 | 44.85 $ | -2.54% (-67%/año) | -1.86% (-56%/año) |
-| ±5% | tras 24 h | 79% | 0 | 33.14 $ | -0.93% (-33%/año) | -2.36% (-65%/año) |
-| ±10% | al salir | 100% | 0 | 26.40 $ | -0.87% (-32%/año) | -1.14% (-39%/año) |
-| ±10% | tras 24 h | 100% | 0 | 26.40 $ | -0.87% (-32%/año) | -1.14% (-39%/año) |
-| ±20% | al salir | 100% | 0 | 14.15 $ | -1.73% (-53%/año) | -0.56% (-22%/año) |
-| ±20% | tras 24 h | 100% | 0 | 14.15 $ | -1.73% (-53%/año) | -0.56% (-22%/año) |
+| ±5% | al salir | 96% | 2 | 45.02 $ | -2.39% (-64%/año) | -1.84% (-54%/año) |
+| ±5% | tras 24 h | 77% | 0 | 33.14 $ | -0.74% (-27%/año) | -2.36% (-64%/año) |
+| ±10% | al salir | 100% | 0 | 26.50 $ | -0.72% (-26%/año) | -1.12% (-38%/año) |
+| ±10% | tras 24 h | 100% | 0 | 26.50 $ | -0.72% (-26%/año) | -1.12% (-38%/año) |
+| ±20% | al salir | 100% | 0 | 14.20 $ | -1.61% (-50%/año) | -0.55% (-21%/año) |
+| ±20% | tras 24 h | 100% | 0 | 14.20 $ | -1.61% (-50%/año) | -0.55% (-21%/año) |
 
 ## ARB ETH 0.05
-Precio 1,637.42 (-5.4% desde el inicio) · mitad/mitad sin LP: -2.70%
+Precio 1,640.60 (-5.2% desde el inicio) · mitad/mitad sin LP: -2.60%
 
 | Rango | Reajuste | En rango | Reajustes | Comisiones | SIN cobertura | CON cobertura |
 |---|---|---|---|---|---|---|
-| ±5% | al salir | 96% | 2 | 45.86 $ | -2.47% (-66%/año) | -1.78% (-54%/año) |
-| ±5% | tras 24 h | 79% | 0 | 34.57 $ | -0.80% (-30%/año) | -2.24% (-63%/año) |
-| ±10% | al salir | 100% | 0 | 26.90 $ | -0.84% (-31%/año) | -1.10% (-38%/año) |
-| ±10% | tras 24 h | 100% | 0 | 26.90 $ | -0.84% (-31%/año) | -1.10% (-38%/año) |
-| ±20% | al salir | 100% | 0 | 14.42 $ | -1.72% (-53%/año) | -0.54% (-21%/año) |
-| ±20% | tras 24 h | 100% | 0 | 14.42 $ | -1.72% (-53%/año) | -0.54% (-21%/año) |
+| ±5% | al salir | 96% | 2 | 46.03 $ | -2.31% (-63%/año) | -1.76% (-53%/año) |
+| ±5% | tras 24 h | 77% | 0 | 34.57 $ | -0.62% (-23%/año) | -2.23% (-62%/año) |
+| ±10% | al salir | 100% | 0 | 26.99 $ | -0.68% (-25%/año) | -1.09% (-37%/año) |
+| ±10% | tras 24 h | 100% | 0 | 26.99 $ | -0.68% (-25%/año) | -1.09% (-37%/año) |
+| ±20% | al salir | 100% | 0 | 14.47 $ | -1.60% (-49%/año) | -0.53% (-20%/año) |
+| ±20% | tras 24 h | 100% | 0 | 14.47 $ | -1.60% (-49%/año) | -0.53% (-20%/año) |
 
 ## ARB BTC 0.05
-Precio 59,211.40 (-3.6% desde el inicio) · mitad/mitad sin LP: -1.79%
+Precio 59,285.92 (-3.5% desde el inicio) · mitad/mitad sin LP: -1.73%
 
 | Rango | Reajuste | En rango | Reajustes | Comisiones | SIN cobertura | CON cobertura |
 |---|---|---|---|---|---|---|
-| ±5% | al salir | 97% | 2 | 29.38 $ | -2.64% (-69%/año) | -1.46% (-47%/año) |
-| ±5% | tras 24 h | 88% | 0 | 24.31 $ | -0.08% (-3%/año) | -1.52% (-49%/año) |
-| ±10% | al salir | 100% | 0 | 16.54 $ | -0.53% (-21%/año) | -0.71% (-27%/año) |
-| ±10% | tras 24 h | 100% | 0 | 16.54 $ | -0.53% (-21%/año) | -0.71% (-27%/año) |
-| ±20% | al salir | 100% | 0 | 8.85 $ | -1.14% (-39%/año) | -0.24% (-10%/año) |
-| ±20% | tras 24 h | 100% | 0 | 8.85 $ | -1.14% (-39%/año) | -0.24% (-10%/año) |
+| ±5% | al salir | 97% | 2 | 29.48 $ | -2.51% (-66%/año) | -1.45% (-46%/año) |
+| ±5% | tras 24 h | 89% | 0 | 24.41 $ | +0.04% (+2%/año) | -1.52% (-48%/año) |
+| ±10% | al salir | 100% | 0 | 16.60 $ | -0.44% (-17%/año) | -0.70% (-26%/año) |
+| ±10% | tras 24 h | 100% | 0 | 16.60 $ | -0.44% (-17%/año) | -0.70% (-26%/año) |
+| ±20% | al salir | 100% | 0 | 8.88 $ | -1.07% (-37%/año) | -0.24% (-10%/año) |
+| ±20% | tras 24 h | 100% | 0 | 8.88 $ | -1.07% (-37%/año) | -0.24% (-10%/año) |
 
 ---
 Datos: `lp_forward_data/` (samples.csv cada lectura, snapshots.csv cada hora, state.json). Código: `lp_forward_test.py`. Se ejecuta solo con GitHub Actions (`.github/workflows/lp.yml`).
